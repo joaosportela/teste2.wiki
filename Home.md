@@ -15,3 +15,6 @@ Here is my text.
 ### Heading 3
 
 Welcome to the teste2 wiki!
+
+[joao.portela@mind.pt](mailto:joao.portela@mind.pt)
+
